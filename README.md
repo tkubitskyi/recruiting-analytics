@@ -53,10 +53,10 @@ Query 2 in the SQL file tests the pipeline logic: no events after the snapshot d
 
 - `recruiting_analytics.sql`: 7 queries, from data checks to the final metrics
 - `Recruiting Analytics 2025-2026.xlsx`: dashboard and supporting sheets
-- `data/`: the three CSV files
+- `vacancies.csv`, `ats_pipeline_events.csv`, `channel_costs.csv`: source data
 
 ## How to run
 
 1. Create a BigQuery dataset named `recruiting_data`.
-2. Load the CSV files from `data/` into tables with the same names (schema: auto detect).
+2. Load the three CSV files into tables with the same names (schema: auto detect).
 3. Run `recruiting_analytics.sql`.
