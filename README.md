@@ -4,6 +4,8 @@ Hiring funnel, channel ROI and time-to-fill analysis in **BigQuery SQL**, with a
 
 > **The data is synthetic.** I worked as a recruiter and prepared this kind of reporting, but the real data is under NDA. The report structure recreates that work; all names and figures are generated. The patterns below were built into the data, so they show what the report can surface, not real findings.
 
+<img width="1012" height="692" alt="image" src="https://github.com/user-attachments/assets/f3126bee-4b3c-4866-8142-24efd4b835d0" />
+
 ## Business questions
 
 1. Which sourcing channels bring hires, and which only bring candidates?
