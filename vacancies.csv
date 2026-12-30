@@ -1,0 +1,219 @@
+vacancy_id,role_title,department,dept_group,seniority,recruiter_name,hiring_manager,open_date,status,close_date,closure_reason
+VAC-001,Product Manager,Product & Analytics,Tech,Middle,Svitlana P.,HM_PRO_3,2026-07-09,Closed,2026-08-11,Filled
+VAC-002,UX/UI Designer,Product & Analytics,Tech,Junior,Maksym D.,HM_PRO_4,2026-09-15,Closed,2026-10-18,Filled
+VAC-004,Customer Support,Operations & Support,Non-Tech,Middle,Maksym D.,HM_OPE_1,2026-01-10,Closed,2026-02-11,No suitable candidate
+VAC-005,QA Engineer,Engineering,Tech,Middle,Maksym D.,HM_ENG_4,2025-02-16,Closed,2025-03-21,Filled
+VAC-006,Frontend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_4,2025-05-06,Closed,2025-06-23,Cancelled by business
+VAC-007,Product Manager,Product & Analytics,Tech,Senior,Andrii M.,HM_PRO_4,2025-04-20,Closed,2025-06-06,No suitable candidate
+VAC-009,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_2,2026-03-17,Closed,2026-04-20,Filled
+VAC-010,Data Analyst,Product & Analytics,Tech,Senior,Andrii M.,HM_PRO_4,2025-08-25,Closed,2025-10-14,Cancelled by business
+VAC-011,QA Engineer,Engineering,Tech,Senior,Andrii M.,HM_ENG_2,2025-10-30,Closed,2025-12-19,No suitable candidate
+VAC-013,Customer Support,Operations & Support,Non-Tech,Middle,Svitlana P.,HM_OPE_4,2025-07-16,Closed,2025-07-26,Filled
+VAC-014,Product Manager,Product & Analytics,Tech,Junior,Olena K.,HM_PRO_1,2026-07-31,Closed,2026-08-22,Filled
+VAC-016,PPC Specialist,Marketing & Sales,Non-Tech,Senior,Andrii M.,HM_MAR_3,2026-03-15,Closed,2026-04-21,Cancelled by business
+VAC-017,Content Manager,Marketing & Sales,Non-Tech,Senior,Andrii M.,HM_MAR_1,2026-03-23,Closed,2026-04-18,Filled
+VAC-018,QA Engineer,Engineering,Tech,Senior,Maksym D.,HM_ENG_4,2026-04-11,Closed,2026-05-16,Filled
+VAC-019,QA Engineer,Engineering,Tech,Middle,Iryna V.,HM_ENG_1,2025-03-28,Closed,2025-04-22,Filled
+VAC-023,Content Manager,Marketing & Sales,Non-Tech,Senior,Iryna V.,HM_MAR_2,2026-03-11,Closed,2026-04-12,Filled
+VAC-024,Account Manager,Operations & Support,Non-Tech,Senior,Maksym D.,HM_OPE_4,2026-03-27,Closed,2026-04-04,Filled
+VAC-025,DevOps,Engineering,Tech,Senior,Andrii M.,HM_ENG_3,2026-01-25,Closed,2026-02-22,Filled
+VAC-026,HR/Admin,Operations & Support,Non-Tech,Senior,Iryna V.,HM_OPE_2,2025-07-16,Closed,2025-08-09,Filled
+VAC-027,Backend Dev,Engineering,Tech,Senior,Iryna V.,HM_ENG_1,2025-01-07,Closed,2025-01-21,Filled
+VAC-029,DevOps,Engineering,Tech,Senior,Olena K.,HM_ENG_2,2025-09-21,Closed,2025-10-16,Filled
+VAC-031,HR/Admin,Operations & Support,Non-Tech,Middle,Svitlana P.,HM_OPE_4,2025-12-19,Closed,2026-01-24,No suitable candidate
+VAC-032,HR/Admin,Operations & Support,Non-Tech,Middle,Andrii M.,HM_OPE_4,2026-01-16,Closed,2026-02-09,Filled
+VAC-033,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_1,2026-06-21,Closed,2026-07-23,Filled
+VAC-034,Content Manager,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_3,2026-11-15,Closed,2026-12-10,Filled
+VAC-035,Backend Dev,Engineering,Tech,Middle,Svitlana P.,HM_ENG_3,2025-12-25,Closed,2026-02-03,Filled
+VAC-036,PPC Specialist,Marketing & Sales,Non-Tech,Junior,Iryna V.,HM_MAR_4,2026-05-02,Closed,2026-06-03,Filled
+VAC-037,Content Manager,Marketing & Sales,Non-Tech,Senior,Andrii M.,HM_MAR_4,2025-10-06,Closed,2025-11-06,No suitable candidate
+VAC-038,DevOps,Engineering,Tech,Senior,Andrii M.,HM_ENG_3,2025-05-15,Closed,2025-06-11,Filled
+VAC-041,UX/UI Designer,Product & Analytics,Tech,Senior,Maksym D.,HM_PRO_4,2026-09-06,Closed,2026-10-27,Cancelled by business
+VAC-042,Product Manager,Product & Analytics,Tech,Senior,Maksym D.,HM_PRO_2,2025-03-12,Closed,2025-04-16,Filled
+VAC-043,SMM Specialist,Marketing & Sales,Non-Tech,Junior,Iryna V.,HM_MAR_1,2025-03-19,Closed,2025-04-13,Filled
+VAC-046,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Maksym D.,HM_MAR_3,2025-08-21,Closed,2025-09-09,Filled
+VAC-047,UX/UI Designer,Product & Analytics,Tech,Middle,Svitlana P.,HM_PRO_3,2026-03-07,Closed,2026-04-30,No suitable candidate
+VAC-048,HR/Admin,Operations & Support,Non-Tech,Middle,Olena K.,HM_OPE_4,2025-09-15,Closed,2025-09-28,Filled
+VAC-049,Sales Manager,Marketing & Sales,Non-Tech,Junior,Iryna V.,HM_MAR_4,2026-05-13,Closed,2026-05-28,Filled
+VAC-050,Backend Dev,Engineering,Tech,Junior,Svitlana P.,HM_ENG_2,2026-11-26,Open,,
+VAC-052,PPC Specialist,Marketing & Sales,Non-Tech,Lead,Svitlana P.,HM_MAR_1,2026-09-09,Closed,2026-10-07,Filled
+VAC-053,Backend Dev,Engineering,Tech,Middle,Olena K.,HM_ENG_2,2025-04-19,Closed,2025-06-08,Cancelled by business
+VAC-054,Account Manager,Operations & Support,Non-Tech,Senior,Andrii M.,HM_OPE_4,2025-03-05,Closed,2025-04-08,Filled
+VAC-055,PPC Specialist,Marketing & Sales,Non-Tech,Junior,Andrii M.,HM_MAR_2,2026-01-04,Closed,2026-02-08,Cancelled by business
+VAC-056,Sales Manager,Marketing & Sales,Non-Tech,Junior,Svitlana P.,HM_MAR_2,2026-04-30,Closed,2026-05-23,Filled
+VAC-057,HR/Admin,Operations & Support,Non-Tech,Junior,Maksym D.,HM_OPE_2,2026-03-17,Closed,2026-04-08,Filled
+VAC-058,DevOps,Engineering,Tech,Senior,Maksym D.,HM_ENG_3,2026-04-04,Closed,2026-04-26,Filled
+VAC-059,Data Analyst,Product & Analytics,Tech,Junior,Iryna V.,HM_PRO_1,2026-03-02,Closed,2026-04-06,Filled
+VAC-061,QA Engineer,Engineering,Tech,Middle,Olena K.,HM_ENG_4,2025-03-31,Closed,2025-05-21,Filled
+VAC-062,Content Manager,Marketing & Sales,Non-Tech,Lead,Svitlana P.,HM_MAR_4,2025-11-04,Closed,2025-11-20,Filled
+VAC-063,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Svitlana P.,HM_MAR_2,2025-04-05,Closed,2025-04-26,Filled
+VAC-065,SMM Specialist,Marketing & Sales,Non-Tech,Junior,Olena K.,HM_MAR_4,2026-10-29,Closed,2026-11-14,Filled
+VAC-068,PPC Specialist,Marketing & Sales,Non-Tech,Junior,Svitlana P.,HM_MAR_2,2025-09-17,Closed,2025-10-08,Filled
+VAC-069,Frontend Dev,Engineering,Tech,Junior,Maksym D.,HM_ENG_1,2025-03-16,Closed,2025-05-01,Filled
+VAC-071,Product Manager,Product & Analytics,Tech,Middle,Svitlana P.,HM_PRO_4,2026-03-19,Closed,2026-04-11,Filled
+VAC-072,QA Engineer,Engineering,Tech,Junior,Olena K.,HM_ENG_4,2026-10-16,Closed,2026-12-05,Filled
+VAC-073,Content Manager,Marketing & Sales,Non-Tech,Middle,Andrii M.,HM_MAR_1,2026-10-20,Closed,2026-11-03,Filled
+VAC-074,HR/Admin,Operations & Support,Non-Tech,Senior,Iryna V.,HM_OPE_4,2026-04-16,Closed,2026-05-22,No suitable candidate
+VAC-075,Backend Dev,Engineering,Tech,Middle,Iryna V.,HM_ENG_1,2026-10-19,Closed,2026-11-29,Filled
+VAC-077,Product Manager,Product & Analytics,Tech,Junior,Olena K.,HM_PRO_2,2026-04-18,Closed,2026-06-10,Filled
+VAC-078,Frontend Dev,Engineering,Tech,Senior,Iryna V.,HM_ENG_1,2025-09-10,Closed,2025-10-03,Filled
+VAC-079,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Svitlana P.,HM_MAR_4,2026-03-25,Closed,2026-05-01,Offer declined
+VAC-082,Content Manager,Marketing & Sales,Non-Tech,Senior,Maksym D.,HM_MAR_1,2026-02-16,Closed,2026-03-14,Filled
+VAC-084,Content Manager,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_1,2025-08-11,Closed,2025-09-12,Offer declined
+VAC-085,Backend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_2,2025-03-15,Closed,2025-05-05,Cancelled by business
+VAC-086,Content Manager,Marketing & Sales,Non-Tech,Middle,Svitlana P.,HM_MAR_1,2026-03-26,Closed,2026-04-07,Filled
+VAC-089,Sales Manager,Marketing & Sales,Non-Tech,Middle,Maksym D.,HM_MAR_1,2025-03-27,Closed,2025-04-20,Filled
+VAC-090,Content Manager,Marketing & Sales,Non-Tech,Senior,Svitlana P.,HM_MAR_4,2026-09-03,Closed,2026-09-27,Filled
+VAC-091,Frontend Dev,Engineering,Tech,Senior,Svitlana P.,HM_ENG_1,2025-04-09,Closed,2025-06-04,No suitable candidate
+VAC-092,DevOps,Engineering,Tech,Middle,Maksym D.,HM_ENG_1,2025-09-24,Closed,2025-10-09,Filled
+VAC-093,Customer Support,Operations & Support,Non-Tech,Middle,Maksym D.,HM_OPE_3,2025-09-15,Closed,2025-10-14,Filled
+VAC-094,Content Manager,Marketing & Sales,Non-Tech,Middle,Andrii M.,HM_MAR_3,2025-10-18,Closed,2025-10-30,Filled
+VAC-095,QA Engineer,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2025-10-10,Closed,2025-11-19,Filled
+VAC-096,Backend Dev,Engineering,Tech,Senior,Iryna V.,HM_ENG_1,2026-06-04,Closed,2026-07-22,Cancelled by business
+VAC-100,Sales Manager,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_1,2026-03-25,Closed,2026-04-16,Filled
+VAC-102,Account Manager,Operations & Support,Non-Tech,Middle,Andrii M.,HM_OPE_4,2026-03-21,Closed,2026-04-14,Filled
+VAC-103,Content Manager,Marketing & Sales,Non-Tech,Middle,Maksym D.,HM_MAR_1,2026-03-05,Closed,2026-03-24,Filled
+VAC-105,Customer Support,Operations & Support,Non-Tech,Junior,Andrii M.,HM_OPE_3,2025-03-08,Closed,2025-04-07,Filled
+VAC-106,PPC Specialist,Marketing & Sales,Non-Tech,Senior,Andrii M.,HM_MAR_3,2025-03-11,Closed,2025-03-20,Filled
+VAC-108,HR/Admin,Operations & Support,Non-Tech,Middle,Iryna V.,HM_OPE_3,2025-09-29,Closed,2025-11-02,Hiring freeze
+VAC-109,Sales Manager,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_1,2025-10-14,Closed,2025-10-26,Filled
+VAC-110,Frontend Dev,Engineering,Tech,Senior,Svitlana P.,HM_ENG_2,2026-01-20,Closed,2026-02-09,Filled
+VAC-112,Frontend Dev,Engineering,Tech,Middle,Svitlana P.,HM_ENG_1,2025-06-26,Closed,2025-07-20,Filled
+VAC-113,Backend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_3,2026-03-20,Closed,2026-05-07,Filled
+VAC-114,Frontend Dev,Engineering,Tech,Middle,Iryna V.,HM_ENG_3,2025-11-23,Closed,2026-01-08,Filled
+VAC-118,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Andrii M.,HM_MAR_4,2025-10-24,Closed,2025-11-29,Cancelled by business
+VAC-119,Sales Manager,Marketing & Sales,Non-Tech,Senior,Andrii M.,HM_MAR_3,2025-10-06,Closed,2025-11-11,Filled
+VAC-120,Sales Manager,Marketing & Sales,Non-Tech,Junior,Andrii M.,HM_MAR_1,2026-10-12,Closed,2026-10-21,Filled
+VAC-122,QA Engineer,Engineering,Tech,Middle,Olena K.,HM_ENG_3,2025-03-08,Closed,2025-04-25,Filled
+VAC-125,Frontend Dev,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2026-08-20,Closed,2026-10-05,Filled
+VAC-126,Data Analyst,Product & Analytics,Tech,Junior,Olena K.,HM_PRO_4,2025-03-28,Closed,2025-05-10,Filled
+VAC-127,Frontend Dev,Engineering,Tech,Junior,Iryna V.,HM_ENG_1,2025-09-06,Closed,2025-10-26,No suitable candidate
+VAC-128,QA Engineer,Engineering,Tech,Senior,Iryna V.,HM_ENG_3,2025-03-11,Closed,2025-03-28,Filled
+VAC-130,QA Engineer,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2026-10-11,Closed,2026-11-25,Filled
+VAC-132,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Svitlana P.,HM_MAR_2,2026-01-17,Closed,2026-02-11,Filled
+VAC-133,UX/UI Designer,Product & Analytics,Tech,Middle,Svitlana P.,HM_PRO_4,2025-03-21,Closed,2025-05-03,Filled
+VAC-136,QA Engineer,Engineering,Tech,Senior,Olena K.,HM_ENG_4,2026-02-12,Closed,2026-04-07,Filled
+VAC-137,Backend Dev,Engineering,Tech,Middle,Andrii M.,HM_ENG_3,2026-09-30,Closed,2026-10-30,Filled
+VAC-138,Product Manager,Product & Analytics,Tech,Middle,Svitlana P.,HM_PRO_2,2026-10-16,Closed,2026-11-13,Filled
+VAC-139,Frontend Dev,Engineering,Tech,Middle,Iryna V.,HM_ENG_2,2025-04-15,Closed,2025-05-14,Filled
+VAC-140,QA Engineer,Engineering,Tech,Junior,Iryna V.,HM_ENG_3,2026-09-04,Closed,2026-10-06,Filled
+VAC-141,Backend Dev,Engineering,Tech,Lead,Andrii M.,HM_ENG_4,2025-03-24,Closed,2025-04-14,Filled
+VAC-143,HR/Admin,Operations & Support,Non-Tech,Middle,Svitlana P.,HM_OPE_4,2025-11-23,Closed,2025-12-19,Filled
+VAC-144,Frontend Dev,Engineering,Tech,Middle,Olena K.,HM_ENG_4,2025-10-19,Closed,2025-11-09,Filled
+VAC-145,QA Engineer,Engineering,Tech,Senior,Svitlana P.,HM_ENG_2,2026-06-27,Closed,2026-08-14,No suitable candidate
+VAC-146,DevOps,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2026-03-09,Closed,2026-04-19,Filled
+VAC-147,QA Engineer,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2025-05-08,Closed,2025-06-24,Filled
+VAC-148,Backend Dev,Engineering,Tech,Junior,Iryna V.,HM_ENG_2,2025-03-26,Closed,2025-04-24,Filled
+VAC-149,Backend Dev,Engineering,Tech,Senior,Svitlana P.,HM_ENG_4,2026-10-30,Closed,2026-12-25,Cancelled by business
+VAC-150,Account Manager,Operations & Support,Non-Tech,Junior,Maksym D.,HM_OPE_4,2025-03-04,Closed,2025-03-22,Filled
+VAC-152,QA Engineer,Engineering,Tech,Senior,Maksym D.,HM_ENG_1,2026-01-08,Closed,2026-02-25,Filled
+VAC-153,Customer Support,Operations & Support,Non-Tech,Middle,Iryna V.,HM_OPE_1,2025-10-31,Closed,2025-11-11,Filled
+VAC-155,Data Analyst,Product & Analytics,Tech,Middle,Iryna V.,HM_PRO_3,2026-10-03,Closed,2026-11-11,Filled
+VAC-156,Frontend Dev,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2026-05-21,Closed,2026-07-06,Filled
+VAC-157,QA Engineer,Engineering,Tech,Senior,Iryna V.,HM_ENG_4,2026-01-19,Closed,2026-02-16,Filled
+VAC-158,Customer Support,Operations & Support,Non-Tech,Middle,Olena K.,HM_OPE_2,2025-06-23,Closed,2025-07-29,Filled
+VAC-159,Frontend Dev,Engineering,Tech,Senior,Olena K.,HM_ENG_2,2026-09-20,Closed,2026-10-24,Filled
+VAC-160,HR/Admin,Operations & Support,Non-Tech,Middle,Maksym D.,HM_OPE_4,2025-11-04,Closed,2025-11-22,Filled
+VAC-161,Content Manager,Marketing & Sales,Non-Tech,Junior,Maksym D.,HM_MAR_1,2025-06-04,Closed,2025-07-10,Cancelled by business
+VAC-162,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Andrii M.,HM_MAR_3,2026-02-20,Closed,2026-03-09,Filled
+VAC-163,Content Manager,Marketing & Sales,Non-Tech,Junior,Andrii M.,HM_MAR_2,2026-10-04,Closed,2026-10-22,Filled
+VAC-164,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_1,2025-12-22,Closed,2026-01-18,Filled
+VAC-168,Backend Dev,Engineering,Tech,Lead,Olena K.,HM_ENG_1,2026-09-03,Closed,2026-10-05,Filled
+VAC-169,HR/Admin,Operations & Support,Non-Tech,Junior,Olena K.,HM_OPE_1,2026-03-16,Closed,2026-03-29,Filled
+VAC-170,Product Manager,Product & Analytics,Tech,Junior,Maksym D.,HM_PRO_1,2025-09-07,Closed,2025-10-20,Filled
+VAC-171,Account Manager,Operations & Support,Non-Tech,Middle,Andrii M.,HM_OPE_3,2025-09-13,Closed,2025-10-16,No suitable candidate
+VAC-172,UX/UI Designer,Product & Analytics,Tech,Junior,Olena K.,HM_PRO_3,2026-10-06,Closed,2026-10-28,Filled
+VAC-173,Backend Dev,Engineering,Tech,Senior,Iryna V.,HM_ENG_2,2025-09-20,Closed,2025-10-21,Filled
+VAC-174,Frontend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_1,2025-04-23,Closed,2025-06-04,Filled
+VAC-176,Sales Manager,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_2,2025-10-19,Closed,2025-11-11,Filled
+VAC-177,Backend Dev,Engineering,Tech,Senior,Iryna V.,HM_ENG_2,2025-09-27,Closed,2025-11-10,Filled
+VAC-178,QA Engineer,Engineering,Tech,Middle,Maksym D.,HM_ENG_1,2026-01-10,Closed,2026-03-05,Cancelled by business
+VAC-179,Data Analyst,Product & Analytics,Tech,Senior,Svitlana P.,HM_PRO_3,2025-03-20,Closed,2025-05-01,Filled
+VAC-181,DevOps,Engineering,Tech,Senior,Olena K.,HM_ENG_1,2026-09-16,Closed,2026-10-23,Filled
+VAC-183,PPC Specialist,Marketing & Sales,Non-Tech,Middle,Andrii M.,HM_MAR_3,2025-06-13,Closed,2025-07-19,Cancelled by business
+VAC-184,Frontend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_4,2026-08-05,Closed,2026-09-29,No suitable candidate
+VAC-186,Sales Manager,Marketing & Sales,Non-Tech,Junior,Svitlana P.,HM_MAR_3,2025-01-27,Closed,2025-03-05,Hiring freeze
+VAC-188,UX/UI Designer,Product & Analytics,Tech,Middle,Maksym D.,HM_PRO_4,2026-03-08,Closed,2026-03-23,Filled
+VAC-190,Frontend Dev,Engineering,Tech,Senior,Andrii M.,HM_ENG_2,2025-04-06,Closed,2025-05-22,Filled
+VAC-191,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Andrii M.,HM_MAR_3,2025-04-25,Closed,2025-06-03,Offer declined
+VAC-192,Sales Manager,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_2,2026-03-27,Closed,2026-04-16,Filled
+VAC-194,QA Engineer,Engineering,Tech,Senior,Andrii M.,HM_ENG_4,2026-01-15,Closed,2026-01-30,Filled
+VAC-197,Backend Dev,Engineering,Tech,Senior,Svitlana P.,HM_ENG_1,2025-04-22,Closed,2025-05-06,Filled
+VAC-199,PPC Specialist,Marketing & Sales,Non-Tech,Junior,Svitlana P.,HM_MAR_1,2026-06-30,Closed,2026-07-18,Filled
+VAC-201,UX/UI Designer,Product & Analytics,Tech,Lead,Olena K.,HM_PRO_2,2025-04-04,Closed,2025-04-23,Filled
+VAC-202,DevOps,Engineering,Tech,Middle,Olena K.,HM_ENG_2,2026-09-04,Closed,2026-09-28,Filled
+VAC-203,HR/Admin,Operations & Support,Non-Tech,Middle,Svitlana P.,HM_OPE_1,2026-06-30,Closed,2026-08-04,No suitable candidate
+VAC-204,Backend Dev,Engineering,Tech,Middle,Andrii M.,HM_ENG_1,2026-04-28,Closed,2026-06-15,Filled
+VAC-206,DevOps,Engineering,Tech,Middle,Iryna V.,HM_ENG_1,2025-03-15,Closed,2025-05-06,No suitable candidate
+VAC-207,Frontend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_2,2026-01-07,Closed,2026-03-03,No suitable candidate
+VAC-208,HR/Admin,Operations & Support,Non-Tech,Senior,Svitlana P.,HM_OPE_2,2026-08-05,Closed,2026-08-15,Filled
+VAC-209,Content Manager,Marketing & Sales,Non-Tech,Junior,Iryna V.,HM_MAR_2,2025-12-06,Closed,2025-12-14,Filled
+VAC-210,Frontend Dev,Engineering,Tech,Junior,Olena K.,HM_ENG_3,2026-04-29,Closed,2026-06-18,Filled
+VAC-212,DevOps,Engineering,Tech,Junior,Svitlana P.,HM_ENG_2,2025-10-17,Closed,2025-11-27,Filled
+VAC-214,QA Engineer,Engineering,Tech,Middle,Svitlana P.,HM_ENG_2,2026-02-15,Closed,2026-04-10,No suitable candidate
+VAC-216,Backend Dev,Engineering,Tech,Middle,Svitlana P.,HM_ENG_2,2026-04-09,Closed,2026-05-12,Filled
+VAC-217,Sales Manager,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_2,2025-06-08,Closed,2025-06-28,Filled
+VAC-220,Content Manager,Marketing & Sales,Non-Tech,Junior,Olena K.,HM_MAR_3,2025-10-07,Closed,2025-11-11,Filled
+VAC-222,Frontend Dev,Engineering,Tech,Middle,Olena K.,HM_ENG_4,2025-06-08,Closed,2025-07-29,Filled
+VAC-223,Frontend Dev,Engineering,Tech,Junior,Olena K.,HM_ENG_4,2025-03-23,Closed,2025-04-23,Filled
+VAC-224,QA Engineer,Engineering,Tech,Lead,Iryna V.,HM_ENG_4,2026-07-16,Closed,2026-09-03,No suitable candidate
+VAC-225,UX/UI Designer,Product & Analytics,Tech,Lead,Svitlana P.,HM_PRO_2,2025-11-14,Closed,2026-01-03,Hiring freeze
+VAC-226,DevOps,Engineering,Tech,Junior,Svitlana P.,HM_ENG_3,2025-10-08,Closed,2025-10-25,Filled
+VAC-227,QA Engineer,Engineering,Tech,Middle,Andrii M.,HM_ENG_1,2025-06-05,Closed,2025-06-29,Filled
+VAC-228,Backend Dev,Engineering,Tech,Lead,Svitlana P.,HM_ENG_1,2026-08-24,Closed,2026-10-14,Cancelled by business
+VAC-230,Frontend Dev,Engineering,Tech,Middle,Olena K.,HM_ENG_4,2025-12-08,Closed,2026-02-03,Offer declined
+VAC-231,HR/Admin,Operations & Support,Non-Tech,Junior,Olena K.,HM_OPE_1,2025-05-30,Closed,2025-06-20,Filled
+VAC-232,Customer Support,Operations & Support,Non-Tech,Junior,Iryna V.,HM_OPE_3,2026-09-20,Closed,2026-10-30,Hiring freeze
+VAC-234,Product Manager,Product & Analytics,Tech,Middle,Maksym D.,HM_PRO_3,2025-03-13,Closed,2025-04-06,Filled
+VAC-236,DevOps,Engineering,Tech,Junior,Svitlana P.,HM_ENG_4,2026-09-08,Closed,2026-10-25,Filled
+VAC-237,PPC Specialist,Marketing & Sales,Non-Tech,Senior,Andrii M.,HM_MAR_4,2025-09-14,Closed,2025-10-14,Filled
+VAC-238,Sales Manager,Marketing & Sales,Non-Tech,Senior,Maksym D.,HM_MAR_1,2026-01-07,Closed,2026-01-15,Filled
+VAC-242,Data Analyst,Product & Analytics,Tech,Senior,Andrii M.,HM_PRO_2,2025-01-02,Closed,2025-02-04,Filled
+VAC-243,Content Manager,Marketing & Sales,Non-Tech,Junior,Iryna V.,HM_MAR_1,2025-07-31,Closed,2025-08-11,Filled
+VAC-244,Content Manager,Marketing & Sales,Non-Tech,Junior,Svitlana P.,HM_MAR_3,2026-03-27,Closed,2026-04-30,Cancelled by business
+VAC-245,QA Engineer,Engineering,Tech,Senior,Andrii M.,HM_ENG_3,2026-01-26,Closed,2026-02-15,Filled
+VAC-246,UX/UI Designer,Product & Analytics,Tech,Lead,Maksym D.,HM_PRO_4,2025-03-20,Closed,2025-04-26,Filled
+VAC-248,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_2,2026-03-21,Closed,2026-04-05,Filled
+VAC-251,SMM Specialist,Marketing & Sales,Non-Tech,Junior,Maksym D.,HM_MAR_1,2025-11-15,Closed,2025-12-20,Filled
+VAC-252,Backend Dev,Engineering,Tech,Middle,Svitlana P.,HM_ENG_3,2026-07-24,Closed,2026-08-24,Filled
+VAC-255,UX/UI Designer,Product & Analytics,Tech,Lead,Svitlana P.,HM_PRO_3,2026-06-20,Closed,2026-08-12,Filled
+VAC-257,Backend Dev,Engineering,Tech,Senior,Maksym D.,HM_ENG_4,2026-02-17,Closed,2026-03-24,Filled
+VAC-258,Content Manager,Marketing & Sales,Non-Tech,Junior,Svitlana P.,HM_MAR_4,2026-09-16,Closed,2026-10-14,Filled
+VAC-259,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Svitlana P.,HM_MAR_4,2025-01-18,Closed,2025-02-19,No suitable candidate
+VAC-260,DevOps,Engineering,Tech,Lead,Olena K.,HM_ENG_2,2026-03-20,Closed,2026-04-04,Filled
+VAC-261,Backend Dev,Engineering,Tech,Senior,Olena K.,HM_ENG_2,2025-06-22,Closed,2025-08-11,Filled
+VAC-263,PPC Specialist,Marketing & Sales,Non-Tech,Lead,Svitlana P.,HM_MAR_2,2025-04-10,Closed,2025-04-27,Filled
+VAC-266,DevOps,Engineering,Tech,Lead,Maksym D.,HM_ENG_4,2025-04-07,Closed,2025-05-21,Filled
+VAC-268,Product Manager,Product & Analytics,Tech,Senior,Andrii M.,HM_PRO_2,2025-09-18,Closed,2025-10-18,Filled
+VAC-270,Content Manager,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_2,2026-04-29,Closed,2026-05-13,Filled
+VAC-273,SMM Specialist,Marketing & Sales,Non-Tech,Senior,Iryna V.,HM_MAR_3,2025-10-31,Closed,2025-12-04,No suitable candidate
+VAC-274,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Maksym D.,HM_MAR_3,2026-05-16,Closed,2026-06-02,Filled
+VAC-275,Sales Manager,Marketing & Sales,Non-Tech,Senior,Maksym D.,HM_MAR_1,2025-05-25,Closed,2025-06-30,No suitable candidate
+VAC-276,QA Engineer,Engineering,Tech,Middle,Maksym D.,HM_ENG_2,2025-02-13,Closed,2025-03-20,Filled
+VAC-277,QA Engineer,Engineering,Tech,Middle,Olena K.,HM_ENG_3,2026-11-28,Open,,
+VAC-278,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_3,2025-05-26,Closed,2025-06-06,Filled
+VAC-280,Data Analyst,Product & Analytics,Tech,Lead,Olena K.,HM_PRO_3,2025-02-09,Closed,2025-04-04,Cancelled by business
+VAC-282,Content Manager,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_2,2025-07-21,Closed,2025-08-07,Filled
+VAC-285,HR/Admin,Operations & Support,Non-Tech,Middle,Olena K.,HM_OPE_2,2025-03-05,Closed,2025-04-07,Filled
+VAC-286,Backend Dev,Engineering,Tech,Middle,Olena K.,HM_ENG_4,2025-12-31,Closed,2026-02-01,Filled
+VAC-287,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Maksym D.,HM_MAR_2,2025-08-25,Closed,2025-09-29,Filled
+VAC-290,Data Analyst,Product & Analytics,Tech,Junior,Iryna V.,HM_PRO_4,2025-10-30,Closed,2025-11-25,Filled
+VAC-292,Product Manager,Product & Analytics,Tech,Senior,Maksym D.,HM_PRO_3,2026-04-29,Closed,2026-05-28,Filled
+VAC-294,Content Manager,Marketing & Sales,Non-Tech,Junior,Iryna V.,HM_MAR_2,2026-03-30,Closed,2026-04-09,Filled
+VAC-295,QA Engineer,Engineering,Tech,Middle,Maksym D.,HM_ENG_2,2025-12-24,Closed,2026-02-18,Cancelled by business
+VAC-297,Sales Manager,Marketing & Sales,Non-Tech,Middle,Iryna V.,HM_MAR_2,2025-06-29,On hold,,Hiring freeze
+VAC-299,SMM Specialist,Marketing & Sales,Non-Tech,Senior,Svitlana P.,HM_MAR_1,2025-04-16,On hold,,Hiring freeze
+VAC-302,HR/Admin,Operations & Support,Non-Tech,Middle,Olena K.,HM_OPE_2,2025-01-31,On hold,,Hiring freeze
+VAC-303,Customer Support,Operations & Support,Non-Tech,Junior,Svitlana P.,HM_OPE_4,2026-04-08,Closed,2026-04-18,Filled
+VAC-304,SMM Specialist,Marketing & Sales,Non-Tech,Middle,Olena K.,HM_MAR_1,2025-04-15,On hold,,Hiring freeze
+VAC-306,Customer Support,Operations & Support,Non-Tech,Senior,Iryna V.,HM_OPE_2,2026-10-12,Closed,2026-11-01,Filled
+VAC-307,Customer Support,Operations & Support,Non-Tech,Senior,Iryna V.,HM_OPE_1,2025-10-23,On hold,,Hiring freeze
+VAC-308,Frontend Dev,Engineering,Tech,Senior,Olena K.,HM_ENG_4,2025-09-05,Closed,2025-10-16,Filled
+VAC-311,Frontend Dev,Engineering,Tech,Senior,Iryna V.,HM_ENG_1,2025-11-10,On hold,,Hiring freeze
+VAC-312,Account Manager,Operations & Support,Non-Tech,Middle,Andrii M.,HM_OPE_1,2025-01-26,Closed,2025-02-26,Filled
+VAC-313,Data Analyst,Product & Analytics,Tech,Middle,Maksym D.,HM_PRO_3,2025-06-21,On hold,,Hiring freeze
+VAC-315,QA Engineer,Engineering,Tech,Middle,Svitlana P.,HM_ENG_4,2026-09-29,Open,,
+VAC-316,HR/Admin,Operations & Support,Non-Tech,Middle,Svitlana P.,HM_OPE_2,2025-05-03,Closed,2025-05-22,Filled
+VAC-317,Frontend Dev,Engineering,Tech,Middle,Maksym D.,HM_ENG_2,2025-07-01,On hold,,Hiring freeze
+VAC-318,QA Engineer,Engineering,Tech,Middle,Andrii M.,HM_ENG_4,2026-03-03,On hold,,Hiring freeze
+VAC-320,QA Engineer,Engineering,Tech,Senior,Olena K.,HM_ENG_2,2026-07-29,On hold,,Hiring freeze
